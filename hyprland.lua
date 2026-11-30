@@ -26,7 +26,7 @@ hl.config({
     },
   },
   decoration = {
-    rounding = 22,
+    rounding = 8,
     rounding_power = 1,
     shadow = {
       enabled = false,
