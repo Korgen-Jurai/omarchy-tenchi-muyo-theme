@@ -1,6 +1,6 @@
 # Omarchy Tenchi Muyo Theme
 
-Tenchi Muyo is a dark palette sampled directly from the *Tenchi Ultrawide* wallpaper: a deep indigo-navy background pulled from the jacket, a bright sky-blue accent from the clouds, and a warm crimson red from the emblem. Gaps, corner rounding, and animations are all matched to the X-1632 theme (`gaps_in = 6`, `gaps_out = 8`, `rounding = 22`, `rounding_power = 1`).
+Tenchi Muyo is a dark palette sampled directly from the *Tenchi Ultrawide* wallpaper: a deep indigo-navy background pulled from the jacket, a bright sky-blue accent from the clouds, and a warm crimson red from the emblem. Gaps, corner rounding, and animations are all matched to the X-1632 theme (`gaps_in = 6`, `gaps_out = 8`, `rounding = 8`, `rounding_power = 1`).
 
 ## Preview
 
